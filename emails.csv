@@ -1,0 +1,4 @@
+id,sender,subject,body
+1,user1@gmail.com,Payment Issue,"I paid yesterday but the order is still pending."
+2,user2@gmail.com,Product Query,"Can you tell me more about your return policy?"
+3,user3@gmail.com,Complaint,"I received the wrong product and I am very disappointed."
